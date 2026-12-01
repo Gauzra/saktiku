@@ -75,7 +75,7 @@ const TransactionForm = ({
                 categoriesData = response.data.data;
             }
 
-            // 🔥 TANPA FILTER is_active
+            // TANPA FILTER is_active
             setCategories(categoriesData);
             console.log("Categories loaded:", categoriesData.length);
 
